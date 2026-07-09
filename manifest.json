@@ -1,0 +1,37 @@
+{
+  "business": "Aicha African Hair Master Braiding",
+  "vertical": "beauty",
+  "category": "Braiding salon",
+  "city": "Baton Rouge LA",
+  "slug": "aicha-african-hair-master-braiding",
+  "art_direction": "Charcoal + coral salon; modern friendly sans",
+  "theme_key": "charcoal-coral",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1C1816",
+    "paper": "#FAF8F6",
+    "accent": "#E86A5C",
+    "secondary": "#2F6B5A"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(225) 927-1160",
+    "address": "10782 N Harrells Ferry Rd, Baton Rouge LA 70816",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
